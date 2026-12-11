@@ -1,5 +1,9 @@
 # Phone Book Management System
 
+<p align="center">
+  <img src="docs/banner.png" alt="Phone Book running in a terminal" width="100%" />
+</p>
+
 #### Video Demo: [https://youtu.be/LMo8FGahBnI](https://youtu.be/LMo8FGahBnI)
 
 #### Description:
