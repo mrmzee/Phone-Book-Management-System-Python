@@ -1,80 +1,58 @@
-# Phone Book Management System
-
 <p align="center">
   <img src="docs/banner.png" alt="Phone Book running in a terminal" width="100%" />
 </p>
 
-#### Video Demo: [https://youtu.be/LMo8FGahBnI](https://youtu.be/LMo8FGahBnI)
+# Phone Book
 
-#### Description:
-The Phone Book Management System is a simple Python-based application for managing contact information. This project allows users to add new contacts, search for contacts by phone number, and store contact details in a JSON file. The contact details include the following fields:
-- First Name
-- Last Name
-- Phone Number
-- Age
-- Country
+[![CI](https://github.com/mrmzee/Phone-Book-Management-System-Python/actions/workflows/ci.yml/badge.svg)](https://github.com/mrmzee/Phone-Book-Management-System-Python/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-### Features
-- **Add Contact**: Users can add a new contact with the necessary details.
-- **Find Contact**: Users can search for a contact by their phone number and view their details.
-- **JSON Storage**: Contacts are stored in a JSON file for persistent storage.
+A small command-line phone book in Python that keeps contacts in a JSON file. [Video demo](https://youtu.be/LMo8FGahBnI).
 
-### Project Structure
-- `project.py`: Contains the main logic for managing contacts, including adding and finding contacts.
-- `test_project.py`: Contains test cases for the functions in `project.py` using the `pytest` framework.
-- `requirements.txt`: Lists the required packages, including `pytest` for running tests.
+## Features
 
-### How to Run
-1. Install the required packages:
-   ```sh
-   pip install -r requirements.txt
+- Add a contact: first name, last name, phone number, age and country
+- Find a contact by phone number
+- Contacts are saved to `contacts.json` on your computer
 
+## Getting started
 
-2. Run the application:
-   ```sh
-   python project.py
+You need Python 3.10 or newer. The app itself has no dependencies.
 
+```bash
+git clone https://github.com/mrmzee/Phone-Book-Management-System-Python.git
+cd Phone-Book-Management-System-Python
+python project.py
+```
 
-3. Run the tests:
-   ```sh
-   pytest test_project.py
+## Usage
 
-### Example Usage
-Upon running the program, users will be presented with a menu to add a contact, find a contact by phone number, or exit the application:
+```text
+1. Add contact
+2. Find contact by phone number
+3. Exit
+Enter your choice:
+```
 
-    ```sh
-      1. Add contact
-      2. Find contact by phone number
-      3. Exit
+## Tests
 
+```bash
+pip install -r requirements.txt
+pytest
+```
 
-To add a contact, users need to follow the prompts to enter the contact's first name, last name, phone number, age, and country. The information will be stored, and a confirmation message will be displayed. To find a contact, users need to enter the phone number, and if the contact exists, their details will be displayed in a readable format:
+## Project structure
 
-    ```sh
-      Contact found:
-      Name: John Doe
-      Last Name: Doe
-      Phone: 1234567890
-      Age: 30
-      Country: USA
+| File | Contents |
+| --- | --- |
+| `project.py` | Loading, saving, adding and finding contacts, and the menu |
+| `test_project.py` | pytest tests |
+| `requirements.txt` | Test dependency |
 
-If the contact is not found, an appropriate message will be displayed.
+## Contributing
 
-Acknowledgements
-This project was developed as part of the CS50 course. I would like to express my gratitude to the CS50 team for providing such a high-quality educational experience. Their resources and guidance have been invaluable in the development of this project.
+Issues and pull requests are welcome. Please read the [contributing guide](https://github.com/mrmzee/.github/blob/main/CONTRIBUTING.md) and the [code of conduct](https://github.com/mrmzee/.github/blob/main/CODE_OF_CONDUCT.md). Report vulnerabilities privately, as described in the [security policy](https://github.com/mrmzee/.github/blob/main/SECURITY.md).
 
-Call for Contributions
-I invite fellow developers to contribute to the further development of this project. There are many potential enhancements that can be made, such as:
+## License
 
-Adding a graphical user interface (GUI) for easier interaction.
-Implementing additional search and filter options.
-Enhancing data validation and error handling.
-Adding the ability to delete or update contacts.
-If you are interested in contributing, please feel free to fork the repository and submit a pull request with your improvements. Your contributions are greatly appreciated and will help make this project more robust and user-friendly.
-
-
-
-
-
-
-
+[MIT](LICENSE). Changes are listed in the [changelog](CHANGELOG.md).
